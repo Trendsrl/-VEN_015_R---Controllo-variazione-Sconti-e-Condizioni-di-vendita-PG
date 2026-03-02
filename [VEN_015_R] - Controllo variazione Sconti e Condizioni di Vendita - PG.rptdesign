@@ -1348,7 +1348,7 @@ SELECT CASE WHEN agente_al_momento IS NOT NULL THEN agente_al_momento ELSE x_age
                                 <label id="45">
                                     <property name="fontFamily">"Calibri"</property>
                                     <property name="textAlign">left</property>
-                                    <text-property name="text">Giornaliera</text-property>
+                                    <text-property name="text">Giornaliera 18.35</text-property>
                                 </label>
                             </cell>
                         </row>
