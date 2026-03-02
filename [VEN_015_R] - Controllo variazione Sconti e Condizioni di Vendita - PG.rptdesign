@@ -1453,6 +1453,13 @@ SELECT CASE WHEN agente_al_momento IS NOT NULL THEN agente_al_momento ELSE x_age
                     <property name="dataType">integer</property>
                 </structure>
             </list-property>
+            <list-property name="sort">
+                <structure>
+                    <expression name="key" type="javascript">row["tot"]</expression>
+                    <property name="direction">desc</property>
+                    <property name="strength">-1</property>
+                </structure>
+            </list-property>
             <column id="75">
                 <property name="width">2.0104166666666665in</property>
             </column>
